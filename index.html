@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>İlaçlık — Gizlilik Politikası / Privacy Policy</title>
+<style>
+  :root { --fg:#1a2b2b; --muted:#5a6b6b; --accent:#0f766e; --bg:#f6f8f8; --card:#fff; --border:#e2e8e8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+         color:var(--fg); background:var(--bg); line-height:1.65; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 20px 80px; }
+  header { text-align:center; padding:24px 0 8px; }
+  header .logo { font-size:40px; }
+  h1 { font-size:26px; margin:8px 0 4px; }
+  .sub { color:var(--muted); font-size:15px; }
+  .updated { color:var(--muted); font-size:13px; text-align:center; margin-top:4px; }
+  .lang-switch { text-align:center; margin:20px 0; }
+  .lang-switch a { display:inline-block; padding:6px 16px; margin:0 4px; border:1px solid var(--border);
+                   border-radius:999px; text-decoration:none; color:var(--accent); font-size:14px; background:var(--card); }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:24px 26px; margin:18px 0; }
+  h2 { font-size:19px; margin:26px 0 10px; color:var(--accent); }
+  h2:first-child { margin-top:0; }
+  ul { padding-left:20px; }
+  li { margin:6px 0; }
+  .pill { display:inline-block; background:#ddf3ef; color:var(--accent); border-radius:8px;
+          padding:2px 8px; font-size:13px; font-weight:600; margin:2px 4px 2px 0; }
+  footer { text-align:center; color:var(--muted); font-size:13px; margin-top:40px; }
+  a { color:var(--accent); }
+  .hidden { display:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">💊</div>
+    <h1>İlaçlık</h1>
+    <div class="sub">Ev ilaç dolabınız, kontrol altında · Your home medicines, under control</div>
+    <div class="updated">Son güncelleme / Last updated: 05.06.2026</div>
+  </header>
+
+  <div class="lang-switch">
+    <a href="#" onclick="setLang('tr');return false;">🇹🇷 Türkçe</a>
+    <a href="#" onclick="setLang('en');return false;">🇬🇧 English</a>
+  </div>
+
+  <!-- ============ TÜRKÇE ============ -->
+  <section id="tr" class="card">
+    <h2>Özet</h2>
+    <p><strong>İlaçlık</strong>, evdeki ilaçlarınızı takip etmeniz için tasarlanmış, <strong>ücretsiz</strong>,
+    <strong>hesap gerektirmeyen</strong> ve <strong>çevrimdışı çalışan</strong> bir uygulamadır.
+    Verileriniz <strong>yalnızca cihazınızda</strong> saklanır. Sizi tanımlayan kişisel verileri toplamaz,
+    sunucularımıza göndermez ve satmaz.</p>
+    <p>
+      <span class="pill">Hesap yok</span>
+      <span class="pill">Reklam yok</span>
+      <span class="pill">Takip/izleme yok</span>
+      <span class="pill">Veri cihazda</span>
+    </p>
+
+    <h2>Hangi veriler işlenir?</h2>
+    <ul>
+      <li><strong>İlaç bilgileri</strong> (ad, barkod, son kullanma tarihi, miktar, kişi/oda etiketi, açılış tarihi):
+      yalnızca cihazınızdaki yerel veritabanında (SQLite) tutulur. Bizim erişimimiz yoktur.</li>
+      <li><strong>API anahtarları</strong> (yapay zekâ özelliğini kullanmayı seçerseniz): cihazın güvenli alanında
+      (Android Keystore / SecureStore) şifreli saklanır, yalnızca sizin girdiğiniz sağlayıcıya gönderilir.</li>
+      <li><strong>Uygulama ayarları</strong> (tema, dil, bildirim tercihleri): cihazda yerel olarak tutulur.</li>
+    </ul>
+
+    <h2>Cihaz izinleri</h2>
+    <ul>
+      <li><strong>Kamera:</strong> yalnızca ilaç kutusundaki barkod/karekodu okumak için kullanılır.
+      Görüntü kaydedilmez, kimseyle paylaşılmaz.</li>
+      <li><strong>Konum:</strong> yalnızca siz nöbetçi eczane aradığınızda, en yakın eczaneleri bulmak için
+      kullanılır. Konum <strong>cihazda işlenir</strong>; tarafımıza gönderilmez veya saklanmaz.</li>
+      <li><strong>Mikrofon:</strong> yalnızca sesli arama özelliğini kullandığınızda, konuşmanızı metne çevirmek için
+      cihaz üzerinde kullanılır.</li>
+      <li><strong>Bildirimler:</strong> son kullanma tarihi yaklaşan ilaçlar için hatırlatma göstermek amacıyla.</li>
+    </ul>
+
+    <h2>İnternet kullanımı</h2>
+    <p>Uygulama temel olarak çevrimdışı çalışır. İnternet yalnızca şu <em>isteğe bağlı</em> durumlarda kullanılır:
+    barkoddan ilaç bilgisi/prospektüs/fiyat sorgulama, nöbetçi eczane listesi, kullanıcı yorumları ve
+    (anahtar girdiyseniz) yapay zekâ açıklamaları. Bu sorgularda sizi tanımlayan kişisel veri gönderilmez.</p>
+
+    <h2>Üçüncü taraflar</h2>
+    <p>Yapay zekâ özelliğini kullanmayı seçerseniz, sorgunuz seçtiğiniz sağlayıcıya (ör. OpenAI, Anthropic, Google)
+    kendi API anahtarınızla gönderilir ve o sağlayıcının gizlilik politikasına tabidir. Bu tamamen isteğe bağlıdır.</p>
+
+    <h2>Çocuklar</h2>
+    <p>Uygulama, ilaçların çocukların erişiminden uzak tutulmasını destekler; çocuklardan bilerek veri toplamaz.</p>
+
+    <h2>Tıbbi sorumluluk reddi</h2>
+    <p>İlaçlık bir <strong>takip aracıdır</strong>; doz, tedavi veya tıbbi tavsiye vermez. Sağlığınızla ilgili
+    kararlar için mutlaka hekiminize veya eczacınıza danışın.</p>
+
+    <h2>Verilerinizin silinmesi</h2>
+    <p>Tüm verileriniz cihazınızda olduğundan, uygulamayı kaldırmanız veya cihaz ayarlarından uygulama verisini
+    temizlemeniz tüm verileri kalıcı olarak siler.</p>
+
+    <h2>İletişim</h2>
+    <p>Sorularınız için: <a href="mailto:cengiz7karaaslan@gmail.com">cengiz7karaaslan@gmail.com</a></p>
+  </section>
+
+  <!-- ============ ENGLISH ============ -->
+  <section id="en" class="card hidden">
+    <h2>Summary</h2>
+    <p><strong>İlaçlık</strong> is a <strong>free</strong>, <strong>account-free</strong> and
+    <strong>offline</strong> app that helps you keep track of the medicines at home.
+    Your data is stored <strong>only on your device</strong>. We do not collect personally identifying
+    data, do not send it to our servers, and do not sell it.</p>
+    <p>
+      <span class="pill">No account</span>
+      <span class="pill">No ads</span>
+      <span class="pill">No tracking</span>
+      <span class="pill">Data on device</span>
+    </p>
+
+    <h2>What data is processed?</h2>
+    <ul>
+      <li><strong>Medicine details</strong> (name, barcode, expiry date, quantity, person/room label, opening date):
+      kept only in the local database (SQLite) on your device. We have no access to it.</li>
+      <li><strong>API keys</strong> (if you choose to use the AI feature): stored encrypted in the device's secure
+      storage (Android Keystore / SecureStore); sent only to the provider you choose.</li>
+      <li><strong>App settings</strong> (theme, language, notification preferences): kept locally on the device.</li>
+    </ul>
+
+    <h2>Device permissions</h2>
+    <ul>
+      <li><strong>Camera:</strong> used only to scan the barcode/QR on a medicine box. Images are not saved or shared.</li>
+      <li><strong>Location:</strong> used only when you search for an on-duty pharmacy, to find the nearest ones.
+      Location is <strong>processed on the device</strong>; it is not sent to us or stored.</li>
+      <li><strong>Microphone:</strong> used only when you use voice search, to convert your speech to text on the device.</li>
+      <li><strong>Notifications:</strong> to remind you about medicines nearing their expiry date.</li>
+    </ul>
+
+    <h2>Internet use</h2>
+    <p>The app works mainly offline. Internet is used only for these <em>optional</em> actions:
+    looking up medicine info/leaflet/price from a barcode, the on-duty pharmacy list, user reviews, and
+    (if you entered a key) AI explanations. No personally identifying data is sent in these requests.</p>
+
+    <h2>Third parties</h2>
+    <p>If you choose to use the AI feature, your query is sent to the provider you select (e.g. OpenAI, Anthropic,
+    Google) using your own API key and is subject to that provider's privacy policy. This is entirely optional.</p>
+
+    <h2>Children</h2>
+    <p>The app supports keeping medicines out of children's reach; it does not knowingly collect data from children.</p>
+
+    <h2>Medical disclaimer</h2>
+    <p>İlaçlık is a <strong>tracking tool</strong>; it does not give dosage, treatment or medical advice.
+    Always consult your doctor or pharmacist for health-related decisions.</p>
+
+    <h2>Deleting your data</h2>
+    <p>Since all your data is on your device, uninstalling the app or clearing the app data from device settings
+    permanently deletes everything.</p>
+
+    <h2>Contact</h2>
+    <p>For questions: <a href="mailto:cengiz7karaaslan@gmail.com">cengiz7karaaslan@gmail.com</a></p>
+  </section>
+
+  <footer>© 2026 İlaçlık · cengizkaraaslan</footer>
+</div>
+
+<script>
+  function setLang(l){
+    document.getElementById('tr').classList.toggle('hidden', l!=='tr');
+    document.getElementById('en').classList.toggle('hidden', l!=='en');
+    document.documentElement.lang = l;
+    try { location.hash = l; } catch(e){}
+  }
+  if (location.hash === '#en') setLang('en');
+</script>
+</body>
+</html>
